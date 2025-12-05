@@ -1,0 +1,463 @@
+/* Uslubning umumiy qoidalari */
+/* Umumiy uslublar */
+#main-header {
+    display: block; /* Har qanday kerakli turi */
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+    text-align: center; /* Markazlash uchun */
+}
+
+/* Container */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start; /* Ikkita bo'limni yuqoridan joylashishga imkon berish */
+    padding: 20px;
+    gap: 20px; /* Elementlar o'rtasidagi bo'shliq */
+}
+
+/* Bo'lim uslubi */
+section {
+    margin: 20px 0;
+    padding: 20px;
+    background: white;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #333;
+}
+#pricing {
+    background-color: #f9f9f9; /* Fon rangi */
+    padding: 20px 20px; /* Ichki bo'shlik */
+    border-radius: 5px; /* Burchaklarni yumshatish */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Soyali effekt */
+}
+
+.pricing {
+    display: flex; /* Flex model */
+    justify-content: space-between; /* Elementlarni tarqatish */
+    gap: 20px; /* Elementlar o'rtasidagi bo'shliq */
+}
+
+.pricing-card {
+    flex: 1; /* Har bir karta uchun bir xil kenglik */
+    padding: 20px; /* Ichki bo'shlik */
+    border: 1px solid #ccc; /* Chiziq */
+    border-radius: 5px; /* Burchaklarni yumshatish */
+    background: #fff; /* Orqa fon rangi */
+    text-align: center; /* Matnni markazga qo'yish */
+}
+
+.pricing-card h3 {
+    color: #333; /* Sarlavha rangi */
+}
+
+.pricing-card p {
+    margin: 10px 0; /* Paragraflar o'rtasida bo'shliq */
+}
+/* Umumiy navigatsiya uslublari */
+#top-menu-nav {
+    background-color: #f3f6f8; /* Navigatsiya fon rangi */
+    padding: 10px 0; /* Yo'l ichki bo'shliqlar */
+}
+
+.nav {
+    display: flex; /* Flex modelini qo'llash */
+    justify-content: center; /* Markazga joylashtirish */
+    list-style: none; /* Ro'yxatning belgilanishini olib tashlash */
+    padding: 0; /* Ichki bo'shliq yo'q */
+    margin: 0; /* Tashqi bo'shliq yo'q */
+}
+
+.nav li {
+    margin: 0 15px; /* Har bir element o'rtasidagi bo'shliq */
+}
+
+.nav a {
+    color: #fcfcfc; /* Havola matn rangi */
+    text-decoration: none; /* Havolalar ostida chiziqni olib tashlash */
+    padding: 10px 15px; /* Havolar uchun ichki bo'shliqlar */
+    border-radius: 5px; /* Burchaklarni yumshatish */
+    transition: background-color 0.3s; /* Rang o'zgarishi uchun animatsiya */
+}
+
+.nav a:hover {
+    background-color: rgba(247, 240, 240, 0.3); /* Hover holatida rang */
+}
+
+/* Mobil qurilmalar uchun */
+@media (max-width: 768px) {
+    #top-menu {
+        flex-direction: column; /* Ustun tarzda joylashtirish */
+        align-items: center; /* Markazga joylashtirish */
+    }
+
+    .nav li {
+        margin: 10px 0; /* Har bir element o'rtasidagi bo'shliqni kamaytirish */
+    }
+}
+/* Aloqa bo'limi */
+form {
+    display: flex;
+    flex-direction: column; /* Elementlarni vertikal ravishda joylashtirish */
+    gap: 15px; /* Form elementlari o'rtasida bo'shliq */
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+textarea,
+select {
+    width: 100%; /* Kenglikni 100% ga uzaytirish */
+    padding: 10px; /* Ichki bo'shliqlar */
+    border: 1px solid #f8f6f6; /* Qirralar */
+    border-radius: 4px; /* Burchaklarning yumshatilishi */
+}
+
+/* Tugmalar */
+input[type="submit"],
+.button {
+    background-color: #28a745; /* Tugma orqa fon rangi */
+    color: #fff; /* Tugma matni rangi */
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%; /* Kenglikni to'liq ekranga uzatish */
+}
+
+input[type="submit"]:hover,
+.button:hover {
+    background-color: #218838; /* Hoverda rangi o'zgaradi */
+}
+/* Global uslublar va umumiy reset */
+* {
+    box-sizing: border-box; /* Barcha elementlar uchun quti modelini hisoblash */
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif; /* Shriftni o'rnatish */
+    background-color: #f4f4f4; /* Umumiy orqa fon rangi */
+    color: #333; /* Umumiy matn rangi */
+    line-height: 1.6; /* Matn o'qish qulayligi */
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+}
+
+.container {
+    max-width: 1350px; /* Kontentni markazlashtirish va kenglikni cheklash */
+    margin: 0 auto;
+    padding: 0 20px; /* Yon tomonlarda bo'shliq qoldirish */
+}
+
+/* Sarlavha uslubi (Header) */
+header {
+    padding: 20px 0;
+    text-align: center;
+    color: #20292f;
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+}
+
+/* Navigatsiya uslubi */
+.nav {
+    list-style: none;
+    display: flex;
+    justify-content: center; /* Menyu elementlarini markazga tekislash */
+}
+
+.nav li {
+    margin: 0 20px;
+}
+
+.nav a {
+    color: #20292f;
+    text-decoration: none;
+    padding: 10px 15px;
+    transition: background-color 0.3s;
+}
+
+.nav a:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+    border-radius: 5px;
+}
+
+/* Bo'lim uslubi (Section general) */
+section {
+    margin: 20px 0;
+    padding: 15px;
+    background: #f4f4f4; /* umumiy fon */
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Sarlavhalar uslubi (h2, h3) */
+h2 {
+    color: #2c3e50; /* To'qroq, professional sarlavha rangi */
+    margin-bottom: 15px;
+    border-bottom: 2px solid #28a745; /* Sarlavha ostiga chiroyli chegara */
+    padding-bottom: 10px;
+}
+
+h3 {
+    color: #28a745;
+    margin: 0;
+}
+
+p {
+    margin-bottom: 15px;
+    color: #34495e;
+    line-height: 1.6;
+}
+
+/* Tugma uslubi */
+.button, .et_pb_button {
+    background-color: #28a745; /* Yashil rang */
+    color: #fff;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover, .et_pb_button:hover {
+    background-color: #218838; /* Hoverda to'qroq rang */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* ========================================= */
+/* Maxsus bo'limlar uslubi */
+/* ========================================= */
+
+/* "Xizmatlar" bo'limi */
+#services {
+    margin: 100px auto;
+    padding: 100px;
+    background: #FFFFFF; /* Xato tuzatildi: Oq fon */
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.service-card {
+    margin: 10px 0;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background: white;
+}
+
+.xizmat:hover {
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* "Biz haqimizda" bo'limi */
+.about-container {
+    max-width: 1350px;
+    margin: 40px auto;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.text-container {
+    flex: 1.5;
+}
+
+.image-container {
+    flex: 1;
+    width: 300px; /* Original qiymat saqlandi, lekin flex uni moslashtiradi */
+}
+
+.image-container img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+/* Tugma o'rash uslubi (oxirgi blok tugatildi) */
+.et_pb_button_wrapper {
+    text-align: left;
+    margin-top: 20px;
+}
+
+
+/* Blog bo'limi */
+#blog {
+    background-color: #e9ecef;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+.post {
+    border: 1px solid #ccc;
+    margin-bottom: 15px;
+    padding: 15px;
+    border-radius: 5px;
+    background-color: #fff;
+}
+
+
+/* Aloqa bo'limi (Contact) */
+#contact {
+    width: 100%;
+    padding: 40px 20px;
+    background-color: #f9f9f9;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+#contact form {
+    display: flex;
+    flex-direction: column;
+}
+
+#contact label {
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+#contact input,
+#contact textarea,
+#contact select {
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 100%;
+}
+
+/* Ro'yxatlar uslubi */
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    margin: 15px 0;
+    color: #20292f;
+}
+
+/* Premium bo'limi (fon rasmi bilan) */
+#page-container {
+    width: 100%;
+    background-color: #f0f8ff;
+}
+
+#premium {
+    background-color: #007bff;
+    /* Rasmni haqiqiy manzil bilan almashtiring */
+    background-image: url('images/hosting-company-01.png');
+    background-repeat: no-repeat;
+    background-position: bottom right; /* Rasmni o'ng pastga joylashtirish */
+    height: 800px;
+    width: 100%;
+    display: flex;
+    align-items: center; /* Kontentni vertikal markazga tekislash */
+    justify-content: flex-start; /* Kontentni chapga tekislash */
+}
+
+/* Rasm uslublari (Umumiy va Retinaga mos) */
+/* .image-container yuqorida about-container ichida ishlatilgan */
+
+.prem-image img {
+    width: 100%; /* Konteynerga moslashish */
+    max-width: 400px; /* Maksimal kenglikni cheklash */
+    height: auto;
+}
+
+/* ========================================= */
+/* Responsiv dizayn (Media Queries) */
+/* ========================================= */
+
+@media (max-width: 768px) {
+    .about-container {
+        flex-direction: column; /* Mobil qurilmalarda ustun qilib joylashtirish */
+        gap: 20px;
+    }
+
+    .image-container, .image-container img {
+        width: 100% !important; /* Rasm mobil qurilmalarda 100% kenglikni egallasin */
+    }
+
+    #services {
+        padding: 50px 20px; /* Xizmatlar bo'limidagi ichki bo'shliqlarni kamaytirish */
+    }
+}
+
+@media (max-width: 480px) {
+    h2 {
+        font-size: 24px; /* Kichik ekranlar uchun sarlavhalar o'lchamini kamaytirish */
+    }
+
+    .button, input[type="submit"], .et_pb_button {
+        padding: 10px 15px; /* Tugma o'lchamini kichiklashtirish */
+        width: 100%; /* Tugmalarni to'liq kenglikka o'tkazish */
+    }
+
+    .nav {
+        flex-direction: column; /* Menyu elementlarini ustma-ust qo'yish */
+        align-items: center;
+    }
+
+    .nav li {
+        margin: 10px 0;
+    }
+}
+/* Rasmlar va ikonkalarga "didli" effektlar qo'shish */
+
+/* Biz haqimizda bo'limidagi katta rasm */
+.about-container .image-container img {
+    border-radius: 10px; /* Yumshoq burchaklar */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Chiroyli soya */
+    transition: transform 0.3s ease;
+}
+
+.about-container .image-container img:hover {
+    transform: scale(1.02); /* Sichqoncha borganda sal kattalashadi */
+}
+
+/* Xizmatlar bo'limidagi kichik ikonkalar */
+.service-card .image-container img {
+    width: 60px; /* Ikonkalar uchun standart o'lcham */
+    height: 60px;
+    object-fit: contain;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+/* Xizmat kartalarining o'ziga effekt berish */
+.service-card {
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.service-card:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    transform: translateY(-5px); /* Sal yuqoriga ko'tariladi */
+}
